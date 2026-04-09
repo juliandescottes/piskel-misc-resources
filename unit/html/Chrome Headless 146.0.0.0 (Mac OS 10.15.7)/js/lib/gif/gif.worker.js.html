@@ -1,0 +1,151 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for js/lib/gif/gif.worker.js</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../prettify.css" />
+    <link rel="stylesheet" href="../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../index.html">All files</a> / <a href="index.html">js/lib/gif</a> gif.worker.js</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">66.66% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>8/12</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">16.66% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>1/6</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>1/1</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">66.66% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>8/12</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line medium'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a></td><td class="line-coverage quiet"><span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">(function () {
+    try {
+        var url;
+        <span class="missing-if-branch" title="if path not taken" >I</span>if (pskl.utils.UserAgent.isIE11) {
+<span class="cstat-no" title="statement not covered" >            url = 'js/lib/gif/gif.ie.worker.js';</span>
+<span class="cstat-no" title="statement not covered" >            if (window.pskl &amp;&amp; window.pskl.appEngineToken_) {</span>
+<span class="cstat-no" title="statement not covered" >                url = '../' + url;</span>
+            }
+        } else {
+            var workerAsString = "(function (b) { function a(b, d) { if ({}.hasOwnProperty.call(a.cache, b)) return a.cache[b]; var e = a.resolve(b); if (!e) throw new Error('Failed to resolve module ' + b); var c = { id: b, require: a, filename: b, exports: {}, loaded: !1, parent: d, children: [] }; d &amp;&amp; d.children.push(c); var f = b.slice(0, b.lastIndexOf('/') + 1); return a.cache[b] = c.exports, e.call(c.exports, c, c.exports, f, b), c.loaded = !0, a.cache[b] = c.exports } a.modules = {}, a.cache = {}, a.resolve = function (b) { return {}.hasOwnProperty.call(a.modules, b) ? a.modules[b] : void 0 }, a.define = function (b, c) { a.modules[b] = c }, a.define('/gif.worker.coffee', function (d, e, f, g) { var b, c; b = a('/GIFEncoder.js', d), c = function (a) { var c, e, d, f; return c = new b(a.width, a.height), a.index === 0 ? c.writeHeader() : c.firstFrame = !1, c.setTransparent(a.transparent), c.setRepeat(a.repeat), c.setDelay(a.delay), c.setQuality(a.quality), c.setPreserveColors(a.preserveColors), c.addFrame(a.data), a.last &amp;&amp; c.finish(), d = c.stream(), a.data = d.pages, a.cursor = d.cursor, a.pageSize = d.constructor.pageSize, a.canTransfer ? (f = function (c) { for (var b = 0, d = a.data.length; b &lt; d; ++b)e = a.data[b], c.push(e.buffer); return c }.call(this, []), self.postMessage(a, f)) : self.postMessage(a) }, self.onmessage = function (a) { return c(a.data) } }), a.define('/GIFEncoder.js', function (e, k, i, j) { function c() { this.page = -1, this.pages = [], this.newPage() } function b(a, b) { this.width = ~~a, this.height = ~~b, this.transparent = null, this.transIndex = 0, this.repeat = -1, this.delay = 0, this.image = null, this.pixels = null, this.indexedPixels = null, this.colorDepth = null, this.colorTab = null, this.usedEntry = new Array, this.palSize = 7, this.dispose = -1, this.firstFrame = !0, this.sample = 10, this.out = new c } var f = a('/TypedNeuQuant.js', e), g = a('/SimpleQuant.js', e), h = a('/LZWEncoder.js', e); c.pageSize = 4096, c.charMap = {}; for (var d = 0; d &lt; 256; d++)c.charMap[d] = String.fromCharCode(d); c.prototype.newPage = function () { this.pages[++this.page] = new Uint8Array(c.pageSize), this.cursor = 0 }, c.prototype.getData = function () { var d = ''; for (var a = 0; a &lt; this.pages.length; a++)for (var b = 0; b &lt; c.pageSize; b++)d += c.charMap[this.pages[a][b]]; return d }, c.prototype.writeByte = function (a) { this.cursor &gt;= c.pageSize &amp;&amp; this.newPage(), this.pages[this.page][this.cursor++] = a }, c.prototype.writeUTFBytes = function (b) { for (var c = b.length, a = 0; a &lt; c; a++)this.writeByte(b.charCodeAt(a)) }, c.prototype.writeBytes = function (b, d, e) { for (var c = e || b.length, a = d || 0; a &lt; c; a++)this.writeByte(b[a]) }, b.prototype.setDelay = function (a) { this.delay = Math.round(a / 10) }, b.prototype.setFrameRate = function (a) { this.delay = Math.round(100 / a) }, b.prototype.setDispose = function (a) { a &gt;= 0 &amp;&amp; (this.dispose = a) }, b.prototype.setRepeat = function (a) { this.repeat = a }, b.prototype.setTransparent = function (a) { this.transparent = a }, b.prototype.setPreserveColors = function (a) { this.preserveColors = a }, b.prototype.addFrame = function (a) { this.image = a, this.getImagePixels(), this.analyzePixels(), this.firstFrame &amp;&amp; (this.writeLSD(), this.writePalette(), this.repeat &gt;= 0 &amp;&amp; this.writeNetscapeExt()), this.writeGraphicCtrlExt(), this.writeImageDesc(), this.firstFrame || this.writePalette(), this.writePixels(), this.firstFrame = !1 }, b.prototype.finish = function () { this.out.writeByte(59) }, b.prototype.setQuality = function (a) { a &lt; 1 &amp;&amp; (a = 1), this.sample = a }, b.prototype.writeHeader = function () { this.out.writeUTFBytes('GIF89a') }, b.prototype.analyzePixels = function () { var h = this.pixels.length, d = h / 3; this.indexedPixels = new Uint8Array(d); var a; if (this.preserveColors) { var i = this.toRGBComponents(this.transparent); a = new g(this.pixels, this.sample, i) } else a = new f(this.pixels, this.sample); a.buildColormap(), this.colorTab = a.getColormap(); var b = 0; for (var c = 0; c &lt; d; c++) { var e = a.lookupRGB(this.pixels[b++] &amp; 255, this.pixels[b++] &amp; 255, this.pixels[b++] &amp; 255); this.usedEntry[e] = !0, this.indexedPixels[c] = e } this.pixels = null, this.colorDepth = 8, this.palSize = 7, this.transparent !== null &amp;&amp; (this.transIndex = this.findClosest(this.transparent)) }, b.prototype.toRGBComponents = function (a) { var b = null; return a &amp;&amp; (b = { r: (a &amp; 16711680) &gt;&gt; 16, g: (a &amp; 65280) &gt;&gt; 8, b: a &amp; 255 }), b }, b.prototype.findClosest = function (e) { if (this.colorTab === null) return -1; var k = (e &amp; 16711680) &gt;&gt; 16, l = (e &amp; 65280) &gt;&gt; 8, m = e &amp; 255, c = 0, d = 16777216, j = this.colorTab.length; for (var a = 0; a &lt; j;) { var f = k - (this.colorTab[a++] &amp; 255), g = l - (this.colorTab[a++] &amp; 255), h = m - (this.colorTab[a] &amp; 255), i = f * f + g * g + h * h, b = parseInt(a / 3); (this.preserveColors || this.usedEntry[b]) &amp;&amp; i &lt; d &amp;&amp; (d = i, c = b), a++ } return c }, b.prototype.getImagePixels = function () { var a = this.width, g = this.height; this.pixels = new Uint8Array(a * g * 3); var b = this.image, c = 0; for (var d = 0; d &lt; g; d++)for (var e = 0; e &lt; a; e++) { var f = d * a * 4 + e * 4; this.pixels[c++] = b[f], this.pixels[c++] = b[f + 1], this.pixels[c++] = b[f + 2] } }, b.prototype.writeGraphicCtrlExt = function () { this.out.writeByte(33), this.out.writeByte(249), this.out.writeByte(4); var b, a; this.transparent === null ? (b = 0, a = 0) : (b = 1, a = 2), this.dispose &gt;= 0 &amp;&amp; (a = dispose &amp; 7), a &lt;&lt;= 2, this.out.writeByte(0 | a | 0 | b), this.writeShort(this.delay), this.out.writeByte(this.transIndex), this.out.writeByte(0) }, b.prototype.writeImageDesc = function () { this.out.writeByte(44), this.writeShort(0), this.writeShort(0), this.writeShort(this.width), this.writeShort(this.height), this.firstFrame ? this.out.writeByte(0) : this.out.writeByte(128 | this.palSize) }, b.prototype.writeLSD = function () { this.writeShort(this.width), this.writeShort(this.height), this.out.writeByte(240 | this.palSize), this.out.writeByte(0), this.out.writeByte(0) }, b.prototype.writeNetscapeExt = function () { this.out.writeByte(33), this.out.writeByte(255), this.out.writeByte(11), this.out.writeUTFBytes('NETSCAPE2.0'), this.out.writeByte(3), this.out.writeByte(1), this.writeShort(this.repeat), this.out.writeByte(0) }, b.prototype.writePalette = function () { this.out.writeBytes(this.colorTab); var b = 768 - this.colorTab.length; for (var a = 0; a &lt; b; a++)this.out.writeByte(0) }, b.prototype.writeShort = function (a) { this.out.writeByte(a &amp; 255), this.out.writeByte(a &gt;&gt; 8 &amp; 255) }, b.prototype.writePixels = function () { var a = new h(this.width, this.height, this.indexedPixels, this.colorDepth); a.encode(this.out) }, b.prototype.stream = function () { return this.out }, e.exports = b }), a.define('/LZWEncoder.js', function (e, g, h, i) { function f(y, D, C, B) { function w(a, b) { r[f++] = a, f &gt;= 254 &amp;&amp; t(b) } function x(b) { u(a), k = i + 2, j = !0, l(i, b) } function u(b) { for (var a = 0; a &lt; b; ++a)h[a] = -1 } function A(z, r) { var g, t, d, e, y, w, s; for (q = z, j = !1, n_bits = q, m = p(n_bits), i = 1 &lt;&lt; z - 1, o = i + 1, k = i + 2, f = 0, e = v(), s = 0, g = a; g &lt; 65536; g *= 2)++s; s = 8 - s, w = a, u(w), l(i, r); a: while ((t = v()) != c) { if (g = (t &lt;&lt; b) + e, d = t &lt;&lt; s ^ e, h[d] === g) { e = n[d]; continue } if (h[d] &gt;= 0) { y = w - d, d === 0 &amp;&amp; (y = 1); do if ((d -= y) &lt; 0 &amp;&amp; (d += w), h[d] === g) { e = n[d]; continue a } while (h[d] &gt;= 0) } l(e, r), e = t, k &lt; 1 &lt;&lt; b ? (n[d] = k++, h[d] = g) : x(r) } l(e, r), l(o, r) } function z(a) { a.writeByte(s), remaining = y * D, curPixel = 0, A(s + 1, a), a.writeByte(0) } function t(a) { f &gt; 0 &amp;&amp; (a.writeByte(f), a.writeBytes(r, 0, f), f = 0) } function p(a) { return (1 &lt;&lt; a) - 1 } function v() { if (remaining === 0) return c; --remaining; var a = C[curPixel++]; return a &amp; 255 } function l(a, c) { g &amp;= d[e], e &gt; 0 ? g |= a &lt;&lt; e : g = a, e += n_bits; while (e &gt;= 8) w(g &amp; 255, c), g &gt;&gt;= 8, e -= 8; if ((k &gt; m || j) &amp;&amp; (j ? (m = p(n_bits = q), j = !1) : (++n_bits, n_bits == b ? m = 1 &lt;&lt; b : m = p(n_bits))), a == o) { while (e &gt; 0) w(g &amp; 255, c), g &gt;&gt;= 8, e -= 8; t(c) } } var s = Math.max(2, B), r = new Uint8Array(256), h = new Int32Array(a), n = new Int32Array(a), g, e = 0, f, k = 0, m, j = !1, q, i, o; this.encode = z } var c = -1, b = 12, a = 5003, d = [0, 1, 3, 7, 15, 31, 63, 127, 255, 511, 1023, 2047, 4095, 8191, 16383, 32767, 65535]; e.exports = f }), a.define('/SimpleQuant.js', function (b, d, e, f) { function a(a, b, c) { return [a, b, c].join('.') } function c(c, d, b) { this.pixels = c, this.palette = [], this.paletteIndex = {}, this.getColormap = function () { return this.palette }, this.buildColormap = function () { var d = this.pixels.length / 3, a = 0; for (var c = 0; c &lt; d; c++) { var e = this.pixels[a++], f = this.pixels[a++], g = this.pixels[a++]; this.addColorToPalette(e, f, g) } b &amp;&amp; this.addColorToPalette(b.r, b.g, b.b) }, this.addColorToPalette = function (c, d, e) { var b = a(c, d, e); this.paletteIndex.hasOwnProperty(b) || (this.palette.push(c), this.palette.push(d), this.palette.push(e), this.paletteIndex[b] = this.palette.length / 3 - 1) }, this.lookupRGB = function (b, c, d) { return this.paletteIndex[a(b, c, d)] } } b.exports = c }), a.define('/TypedNeuQuant.js', function (A, F, E, D) { function C(A, B) { function I() { o = [], q = new Int32Array(256), t = new Int32Array(a), y = new Int32Array(a), z = new Int32Array(a &gt;&gt; 3); var c, d; for (c = 0; c &lt; a; c++)d = (c &lt;&lt; b + 8) / a, o[c] = new Float64Array([d, d, d, 0]), y[c] = e / a, t[c] = 0 } function J() { for (var c = 0; c &lt; a; c++)o[c][0] &gt;&gt;= b, o[c][1] &gt;&gt;= b, o[c][2] &gt;&gt;= b, o[c][3] = c } function K(b, a, c, e, f) { o[a][0] -= b * (o[a][0] - c) / d, o[a][1] -= b * (o[a][1] - e) / d, o[a][2] -= b * (o[a][2] - f) / d } function L(j, e, n, l, k) { var h = Math.abs(e - j), i = Math.min(e + j, a), g = e + 1, f = e - 1, m = 1, b, d; while (g &lt; i || f &gt; h) d = z[m++], g &lt; i &amp;&amp; (b = o[g++], b[0] -= d * (b[0] - n) / c, b[1] -= d * (b[1] - l) / c, b[2] -= d * (b[2] - k) / c), f &gt; h &amp;&amp; (b = o[f--], b[0] -= d * (b[0] - n) / c, b[1] -= d * (b[1] - l) / c, b[2] -= d * (b[2] - k) / c) } function C(p, s, q) { var h = 2147483647, k = h, d = -1, m = d, c, j, e, n, l; for (c = 0; c &lt; a; c++)j = o[c], e = Math.abs(j[0] - p) + Math.abs(j[1] - s) + Math.abs(j[2] - q), e &lt; h &amp;&amp; (h = e, d = c), n = e - (t[c] &gt;&gt; i - b), n &lt; k &amp;&amp; (k = n, m = c), l = y[c] &gt;&gt; g, y[c] -= l, t[c] += l &lt;&lt; f; return y[d] += x, t[d] -= r, m } function D() { var d, b, e, c, h, g, f = 0, i = 0; for (d = 0; d &lt; a; d++) { for (e = o[d], h = d, g = e[1], b = d + 1; b &lt; a; b++)c = o[b], c[1] &lt; g &amp;&amp; (h = b, g = c[1]); if (c = o[h], d != h &amp;&amp; (b = c[0], c[0] = e[0], e[0] = b, b = c[1], c[1] = e[1], e[1] = b, b = c[2], c[2] = e[2], e[2] = b, b = c[3], c[3] = e[3], e[3] = b), g != f) { for (q[f] = i + d &gt;&gt; 1, b = f + 1; b &lt; g; b++)q[b] = d; f = g, i = d } } for (q[f] = i + n &gt;&gt; 1, b = f + 1; b &lt; 256; b++)q[b] = n } function E(j, i, k) { var b, d, c, e = 1e3, h = -1, f = q[i], g = f - 1; while (f &lt; a || g &gt;= 0) f &lt; a &amp;&amp; (d = o[f], c = d[1] - i, c &gt;= e ? f = a : (f++, c &lt; 0 &amp;&amp; (c = -c), b = d[0] - j, b &lt; 0 &amp;&amp; (b = -b), c += b, c &lt; e &amp;&amp; (b = d[2] - k, b &lt; 0 &amp;&amp; (b = -b), c += b, c &lt; e &amp;&amp; (e = c, h = d[3])))), g &gt;= 0 &amp;&amp; (d = o[g], c = i - d[1], c &gt;= e ? g = -1 : (g--, c &lt; 0 &amp;&amp; (c = -c), b = d[0] - j, b &lt; 0 &amp;&amp; (b = -b), c += b, c &lt; e &amp;&amp; (b = d[2] - k, b &lt; 0 &amp;&amp; (b = -b), c += b, c &lt; e &amp;&amp; (e = c, h = d[3])))); return h } function F() { var c, f = A.length, D = 30 + (B - 1) / 3, y = f / (3 * B), q = ~~(y / w), n = d, o = u, a = o &gt;&gt; h; for (a &lt;= 1 &amp;&amp; (a = 0), c = 0; c &lt; a; c++)z[c] = n * ((a * a - c * c) * m / (a * a)); var i; f &lt; s ? (B = 1, i = 3) : f % l !== 0 ? i = 3 * l : f % k !== 0 ? i = 3 * k : f % p !== 0 ? i = 3 * p : i = 3 * j; var r, t, x, e, g = 0; c = 0; while (c &lt; y) if (r = (A[g] &amp; 255) &lt;&lt; b, t = (A[g + 1] &amp; 255) &lt;&lt; b, x = (A[g + 2] &amp; 255) &lt;&lt; b, e = C(r, t, x), K(n, e, r, t, x), a !== 0 &amp;&amp; L(a, e, r, t, x), g += i, g &gt;= f &amp;&amp; (g -= f), c++, q === 0 &amp;&amp; (q = 1), c % q === 0) for (n -= n / D, o -= o / v, a = o &gt;&gt; h, a &lt;= 1 &amp;&amp; (a = 0), e = 0; e &lt; a; e++)z[e] = n * ((a * a - e * e) * m / (a * a)) } function G() { I(), F(), J(), D() } function H() { var b = [], g = []; for (var c = 0; c &lt; a; c++)g[o[c][3]] = c; var d = 0; for (var e = 0; e &lt; a; e++) { var f = g[e]; b[d++] = o[f][0], b[d++] = o[f][1], b[d++] = o[f][2] } return b } var o, q, t, y, z; this.buildColormap = G, this.getColormap = H, this.lookupRGB = E } var w = 100, a = 256, n = a - 1, b = 4, i = 16, e = 1 &lt;&lt; i, f = 10, B = 1 &lt;&lt; f, g = 10, x = e &gt;&gt; g, r = e &lt;&lt; f - g, z = a &gt;&gt; 3, h = 6, t = 1 &lt;&lt; h, u = z * t, v = 30, o = 10, d = 1 &lt;&lt; o, q = 8, m = 1 &lt;&lt; q, y = o + q, c = 1 &lt;&lt; y, l = 499, k = 491, p = 487, j = 503, s = 3 * j; A.exports = C }), a('/gif.worker.coffee') }.call(this, this))"
+&nbsp;
+            var typedArray = [workerAsString];
+            var blob = new Blob(typedArray, {
+                type: "application/javascript"
+            }); // pass a useful mime type here
+            url = URL.createObjectURL(blob);
+        }
+        window.GifWorkerURL = url;
+    } catch (e) {
+<span class="cstat-no" title="statement not covered" >        console.error("Could not create worker", e.message);</span>
+    }
+})();
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-04-09T20:29:58.267Z
+            </div>
+        <script src="../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../sorter.js"></script>
+        <script src="../../../block-navigation.js"></script>
+    </body>
+</html>
+    
